@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judah Adler — Generative AI Engineer</title>
+<meta name="description" content="Judah Adler is a Generative AI Engineer at Dataiku in New York — building LLM agent systems, evaluation pipelines, and shipped iOS/Android apps including BrackTrack, MeFirst, Vyral, and the Whole Year Puzzle companion.">
+<meta property="og:title" content="Judah Adler — Generative AI Engineer">
+<meta property="og:description" content="LLM agent systems, evals, and shipped apps. GenAI Engineer at Dataiku, New York.">
+<meta property="og:type" content="profile">
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --border: #30363d;
+    --text: #e6edf3; --muted: #8b949e; --accent: #60a5fa; --green: #27c93f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 820px; margin: 0 auto; padding: 40px 20px 80px; }
+  img.banner { width: 100%; height: auto; display: block; margin-bottom: 32px; }
+  h2 {
+    font-size: 1.3rem; margin: 48px 0 16px; padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note {
+    border-left: 3px solid var(--accent); background: var(--panel);
+    padding: 12px 16px; border-radius: 0 8px 8px 0; color: var(--muted);
+  }
+  .note strong { color: var(--text); }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    padding: 16px 20px; margin: 14px 0;
+  }
+  .card h3 { margin: 0 0 2px; font-size: 1.05rem; }
+  .card .meta { color: var(--muted); font-size: 0.8rem; margin-bottom: 8px; }
+  .card p { margin: 6px 0; }
+  .card .tech { color: var(--muted); font-size: 0.88rem; }
+  .badges img { margin: 3px 4px 3px 0; height: 20px; }
+  .diagram { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px; overflow-x: auto; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); padding-top: 16px; }
+  @media (max-width: 600px) { main { padding: 20px 14px 60px; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="banner" src="banner.svg" alt="Judah Adler — Generative AI Engineer. Terminal-style banner: building LLM agent harnesses at Dataiku, shipping iOS and Android apps solo, teaching agents to file their own bug fixes.">
+
+  <p>I build LLM-powered agent systems at <a href="https://www.dataiku.com">Dataiku</a> — before that, GenAI at AIG. On the side I take products the whole way myself: agent harness design, eval pipelines, mobile clients, backends, and the app-store release.</p>
+
+  <p class="note"><strong>Where's the code?</strong> Almost all of it is in private repos — client work, live products, and things I'm not ready to open-source. The proof is in the app stores, not the repo list. I'm always happy to do a guided code walkthrough live.</p>
+
+  <h2>🚀 Shipped products</h2>
+
+  <div class="card">
+    <h3>🧩 Whole Year Puzzle</h3>
+    <div class="meta">iOS + Android · 2026 · private</div>
+    <p>Companion app for a physical wooden calendar puzzle — cold-pitched the maker, closed the contract with a working demo, shipped to both stores.</p>
+    <p class="tech">Dancing Links (DLX) exact-cover solver pre-computing all 366 daily puzzles, bundled offline for zero-latency play · Supabase auth + IAP + community solve stats</p>
+  </div>
+
+  <div class="card">
+    <h3>🏀 BrackTrack</h3>
+    <div class="meta">2026 · private</div>
+    <p>March Madness bracket HQ — upload a photo of any paper bracket, AI parses it, and live scores track all your brackets through the tournament. Reached ~500 users organically off Twitter; shipped the scaling fixes from a plane at 10,000&nbsp;ft the morning the tournament tipped off.</p>
+    <p class="tech">Next.js + Supabase + Stripe · Claude / GPT-4o vision for bracket-photo extraction · ESPN live data every 3 min · Playwright + Vitest</p>
+  </div>
+
+  <div class="card">
+    <h3>🥇 MeFirst</h3>
+    <div class="meta">2025 · private</div>
+    <p>Social app where users claim unique "firsts" and the community challenges them.</p>
+    <p class="tech">React Native, 48K lines, 38 screens · 3-stage AI duplicate detection: Cohere embeddings → Pinecone vector search → Gemini adjudication, with cost-saving confidence fallbacks</p>
+  </div>
+
+  <div class="card">
+    <h3>🤝 Vyral</h3>
+    <div class="meta">2025 · private</div>
+    <p>Two-sided creator ↔ brand matchmaking with swipe profiles and real-time deal negotiation.</p>
+    <p class="tech">Instagram/YouTube/TikTok OAuth analytics ingestion on scheduled jobs · multi-factor compatibility scoring with dealbreaker filters</p>
+  </div>
+
+  <div class="card">
+    <h3>🏈 NFL analytics suite</h3>
+    <div class="meta">2022 – present · partly public</div>
+    <p>Statistical analyses (<a href="https://github.com/judahadler/FootballPy">FootballPy</a>, public) plus private agents: an automated fantasy roster manager and <em>Cherry Picker</em>, a conversational agent that digs up obscure stats to win football arguments.</p>
+    <p class="tech">pandas · nfl_data_py · statsmodels · LLM tool-use over live data</p>
+  </div>
+
+  <div class="card">
+    <h3>🎧 MashupGenerator</h3>
+    <div class="meta">public</div>
+    <p><a href="https://github.com/judahadler/MashupGenerator">CLI that scans my music library</a> and recommends harmonically compatible mashup pairings.</p>
+    <p class="tech">Key theory (relative/adjacent scales), pitch-shift suggestions, BPM matching · MariaDB</p>
+  </div>
+
+  <h2>🤖 The kind of system I build at work</h2>
+  <p>Tech lead on a Slack-native AI assistant that gets "onboarded" per team like a new hire — and helps maintain itself:</p>
+
+  <div class="diagram">
+    <pre class="mermaid">
+flowchart LR
+    U([Slack message]) --> H{ReAct agent loop}
+    H -->|typed tool call| S[Pluggable skill registry]
+    S --> G{Confirmation gate}
+    G --> X[Execute]
+    X --> H
+    H -->|answer| U
+    X -. failures, bad convos, user reports .-> L[(Feedback log)]
+    L --> T[Automated triage agent]
+    T -->|generates fix| PR[Pull request → human review]
+    </pre>
+  </div>
+
+  <p>Also at Dataiku: a research-agent app that has generated <strong>1,000+ sales decks</strong> for 120 AEs, plus specialist agents (Sales, IT, HR, Partner Alliance) that set the team's security and development patterns. At AIG: ground-truth eval pipelines in Palantir Foundry, and a GenAI migration tool that cut a 50,000-query SQL migration from <strong>6 months to 4 weeks</strong>.</p>
+
+  <h2>🛠 Stack</h2>
+  <p class="badges">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native">
+    <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+    <img src="https://img.shields.io/badge/Claude_API_·_Agent_SDK-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API and Agent SDK">
+    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+    <img src="https://img.shields.io/badge/AWS_Bedrock_·_Lambda-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Bedrock and Lambda">
+    <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP">
+    <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone">
+    <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+    <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP">
+    <img src="https://img.shields.io/badge/Dataiku_DSS-2AB1AC?style=flat-square" alt="Dataiku DSS">
+    <img src="https://img.shields.io/badge/Palantir_Foundry-101113?style=flat-square&logo=palantir&logoColor=white" alt="Palantir Foundry">
+  </p>
+
+  <h2>📫 Reach me</h2>
+  <p><a href="mailto:adlerjudah@gmail.com">adlerjudah@gmail.com</a> · <a href="https://github.com/judahadler">github.com/judahadler</a></p>
+
+  <footer>
+    🎓 B.S. Computer Engineering, University of Maryland · when not coding: music production (see <a href="https://github.com/judahadler/MashupGenerator">MashupGenerator</a>), fishing, and arguing about football with data (see <a href="https://github.com/judahadler/FootballPy">FootballPy</a>)
+  </footer>
+</main>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({ startOnLoad: true, theme: "dark" });
+</script>
+</body>
+</html>
